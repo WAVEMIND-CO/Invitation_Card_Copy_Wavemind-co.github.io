@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baat Pakki Invitation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="container">
+
+    <!-- ENVELOPE IMAGE -->
+    <div class="envelope-screen">
+
+        <!-- YOUR ENVELOPE IMAGE -->
+        <img src="envelope.png" class="envelope-img">
+
+        <!-- BUTTON -->
+        <button class="open-btn" onclick="openCard()">
+            Open Card
+        </button>
+
+        <!-- GUEST DETAILS -->
+        <div class="guest-box">
+            <h1>Humma Bhabi</h1>
+            <p>Persons Invited – With Family</p>
+        </div>
+
+    </div>
+
+    <!-- INVITATION CARD -->
+    <div class="card-screen">
+
+        <!-- YOUR CARD IMAGE -->
+        <img src="card.png" class="card-img">
+
+    </div>
+
+</div>
+
+<script>
+
+function openCard(){
+    document.getElementById('container').classList.add('open');
+}
+
+</script>
+
+</body>
+</html>
